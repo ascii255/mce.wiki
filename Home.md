@@ -1,1 +1,6 @@
-Welcome to the mce wiki!
+* [Requirements](https://github.com/ascii255/mce/wiki/Requirements)
+* [How was the initial package created](https://github.com/ascii255/mce/wiki/How-was-the-initial-package-created)
+* [Setup for compiling](https://github.com/ascii255/mce/wiki/Setup-for-compiling)
+* [Max-CMake-Modules](https://github.com/ascii255/mce/wiki/Max-CMake-Modules)
+* [Min-API](https://github.com/ascii255/mce/wiki/Min‐API)
+* [Slides](https://github.com/ascii255/mce/wiki/Slides)
