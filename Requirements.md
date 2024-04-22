@@ -15,6 +15,11 @@ brew install --cask cmake
 ```
 or download directly from [CMake Download](https://cmake.org/download)
 
+If you downloaded CMake directly and want to link the binaries, use
+```
+sudo /Applications/CMake.app/Contents/bin/cmake-gui --install
+```
+
 Windows
 -------
 ### Git
